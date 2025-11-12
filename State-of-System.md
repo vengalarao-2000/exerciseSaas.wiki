@@ -1,1 +1,1 @@
-State of System:
+Application is working fine for all image inputs. When user uploads an image and click on submit button, the submit event handler is invoked for the form and send the form information to /upload endpoint. Here multer is used to process the image input from the user and send to vision API for label detection. Once after obtaining the vision results we'll attach the labels list to response JSON objects and send it to UI, with DOM rendering pre tag is filled with vision labels.
