@@ -2,23 +2,19 @@
 
 **index.html(This has a form and takes an image as input)**
 
-Use form tag to take input from the user. Specify which method to call on submitting this form using action attribute. <pre> tag is used to populate the labels and score associated with each label after getting results from vision API.
-
+Use form tag to take input from the user. Specify which method to call on submitting this form using action attribute. pre tag is used to populate the labels and score associated with each label after getting results from vision API.
 <img width="1919" height="1011" alt="image" src="https://github.com/user-attachments/assets/11b0d773-c77b-4a95-824e-d1e699c6ef2e" />
 
-Added an event listener to the form on submit that calls /upload in nodeJS's server.js file. Then use a map function to print the results in <pre> tag.
-
+Added an event listener to the form on submit that calls /upload in nodeJS's server.js file. Then use a map function to print the results in pre tag.
 <img width="1919" height="1006" alt="image" src="https://github.com/user-attachments/assets/7087c123-d4e5-440a-9f0c-67018c246f53" />
 
 **server.js**
 
 Install the dependencies: express (for handling APIs), multer (for file uploads) and @google-cloud/vision (to make vision API call for label detection)
 Here multer is configured such that when an image is uploaded we'll store in RAM and send this file data to vision API.
-
 <img width="1919" height="1009" alt="image" src="https://github.com/user-attachments/assets/59fe35de-c1fe-4490-a4e9-18eab49ff50e" />
 
 Create a handler for /upload that calls vision API's labelDetection(image) for detecting labels in given image. For each label detected send the description and score as a list to UI to display. catch block is invoked in case of exception.
-
 <img width="1919" height="1006" alt="image" src="https://github.com/user-attachments/assets/7de3a2fe-bfd0-4e69-a2db-7d4fe8fd5361" />
 
 **keys/vision-runner.json**
