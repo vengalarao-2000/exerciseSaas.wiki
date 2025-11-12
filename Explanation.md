@@ -18,7 +18,7 @@ Create a handler for /upload that calls vision API's labelDetection(image) for d
 <img width="1919" height="1006" alt="image" src="https://github.com/user-attachments/assets/7de3a2fe-bfd0-4e69-a2db-7d4fe8fd5361" />
 
 ### keys/vision-runner.json
-This informs which server account and cloud project to use to vision API call. Set this as mentioned below when launching application on your machine.
+This informs which service account and cloud project to use to call vision API. Set this as mentioned below when launching application locally.
 <img width="975" height="504" alt="image" src="https://github.com/user-attachments/assets/1cc47424-8fba-437f-9c90-d0fb0261316e" />
 
 When deploying the application on cloud, it uses Application Default Credentials (from project in which you are deploying the application).
