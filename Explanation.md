@@ -3,10 +3,11 @@
 **index.html(This has a form and takes an image as input)**
 
 Use form tag to take input from the user. Specify which method to call on submitting this form using action attribute. pre tag is used to populate the labels and score associated with each label after getting results from vision API.
-<img width="1919" height="1011" alt="image" src="https://github.com/user-attachments/assets/11b0d773-c77b-4a95-824e-d1e699c6ef2e" />
+<img width="1900" height="964" alt="image" src="https://github.com/user-attachments/assets/3c2399ca-9848-4eb6-9f6e-15e8df3490f0" />
 
-Added an event listener to the form on submit that calls /upload in nodeJS's server.js file. Then use a map function to print the results in pre tag.
-<img width="1919" height="1006" alt="image" src="https://github.com/user-attachments/assets/7087c123-d4e5-440a-9f0c-67018c246f53" />
+Added an event listener to the form on submit that calls /upload in nodeJS's server.js file and prevent the form from sending request to vision API if an invalid file type like .pdf, .doc is provided. Then use a map function to print the results in pre tag.
+<img width="1919" height="1002" alt="image" src="https://github.com/user-attachments/assets/e147e789-94e2-4c64-a667-afd42371ef70" />
+<img width="1919" height="1007" alt="image" src="https://github.com/user-attachments/assets/69cbab03-cebb-4571-8f2e-2bcaacf98bdf" />
 
 **server.js**
 
