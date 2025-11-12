@@ -1,6 +1,6 @@
 # Code walkthrough
 
-### index.html(This has a form and takes an image as input)
+**index.html(This has a form and takes an image as input)**
 
 Use form tag to take input from the user. Specify which method to call on submitting this form using action attribute. <pre> tag is used to populate the labels and score associated with each label after getting results from vision API.
 
@@ -10,7 +10,7 @@ Added an event listener to the form on submit that calls /upload in nodeJS's ser
 
 <img width="1919" height="1006" alt="image" src="https://github.com/user-attachments/assets/7087c123-d4e5-440a-9f0c-67018c246f53" />
 
-### server.js
+**server.js**
 
 Install the dependencies: express (for handling APIs), multer (for file uploads) and @google-cloud/vision (to make vision API call for label detection)
 Here multer is configured such that when an image is uploaded we'll store in RAM and send this file data to vision API.
@@ -21,14 +21,14 @@ Create a handler for /upload that calls vision API's labelDetection(image) for d
 
 <img width="1919" height="1006" alt="image" src="https://github.com/user-attachments/assets/7de3a2fe-bfd0-4e69-a2db-7d4fe8fd5361" />
 
-### keys/vision-runner.json
+**keys/vision-runner.json**
 This informs which service account and cloud project to use to call vision API. Set this as mentioned below when launching application locally.
 
 <img width="975" height="504" alt="image" src="https://github.com/user-attachments/assets/1cc47424-8fba-437f-9c90-d0fb0261316e" />
 
 When deploying the application on cloud, it uses Application Default Credentials (from project in which you are deploying the application).
 
-### app.yaml (configuration file used when deploying the app to GAE)
+**app.yaml (configuration file used when deploying the app to GAE)**
 
 <img width="1919" height="1009" alt="image" src="https://github.com/user-attachments/assets/d2808e25-33ac-4b1c-8d41-3f02a27a5fb1" />
 
